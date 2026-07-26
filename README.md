@@ -24,13 +24,7 @@ backend services, and practical automation.
 - Document what changed, why it changed, and how it was verified.
 - Keep credentials, personal data, and runtime state out of Git.
 
-## Selected public work
+## Public work
 
-### [Java Project B](https://github.com/proadress/java-projectB)
-
-A 2022 Java Swing game modernized from an IDE-dependent project into a
-reproducible Gradle build with UTF-8 sources, GitHub Actions, runnable artifacts,
-architecture documentation, and a detailed maintenance record.
-
-More projects will be added only after privacy, ownership, licensing, and
+Public projects are added only after privacy, ownership, licensing, and
 reproducibility reviews are complete.
