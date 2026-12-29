@@ -7,7 +7,7 @@ I build software for medical imaging research and connected devices. I also writ
 ## Selected projects
 
 - **[Medical imaging · Python](https://github.com/proadress/port-cath-carina-localization)** — Locate catheter tips and the carina on X-rays. The [reproducibility notes](https://github.com/proadress/port-cath-carina-localization/blob/main/REPRODUCIBILITY.md) explain what can be checked without patient data or trained weights.
-- **[Class Notes · Rust](https://github.com/proadress/class-notes-rust)** — Turn a lecture video into audio, screenshots of slide changes, and a timestamp index. This is an independent Rust rewrite of [class-notes](https://github.com/Hzin-Tsu-Chen/class-notes).
+- **[Class Notes · Rust](https://github.com/proadress/class-notes-rust)** — Turn a lecture video into audio, screenshots of slide changes, and a timestamp index. An independent Rust implementation inspired by [shellychen’s Class Notes](https://github.com/proadress/class-notes-rust/blob/main/CREDITS.md).
 - **[Desktop Pet · Java](https://github.com/proadress/desktop-pet-java)** — A Swing desktop companion with plugins loaded through Java’s ServiceLoader.
 - **[Seat occupancy · Arduino and FastAPI](https://github.com/proadress/stolencar-fastapi)** — A classroom prototype that sends one ultrasonic sensor’s readings to a web dashboard. Other seats are simulated.
 
